@@ -1,0 +1,19 @@
+{
+  "section": "4.1",
+  "directory": "MaT_300",
+  "sigma_star": 1.0,
+  "MaT": 300,
+  "DeltaT0_K": 0,
+  "gammaT_N_per_m_K": 0.0000984850767620536,
+  "Oh": 0.01,
+  "mu_Pa_s": 0.0035700840326244425,
+  "alpha_m2_s": 1.3333333333333334e-07,
+  "D_m2_s": 1e-09,
+  "qF_J_kg": 500000.0,
+  "T0_K": 298,
+  "TEND_STAR": 15,
+  "MAXLEVEL_INTERFACE": 11,
+  "original_endpoint_case": "matched_to_corrected_MaT_600_framework",
+  "interface_sigma_state": "joint_Z_H_extension_then_equilibrium_reconstruction",
+  "video_temperature_ranges_K": [[298, 310], [298, 320]]
+}
