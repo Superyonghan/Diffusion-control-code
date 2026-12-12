@@ -1,0 +1,56 @@
+[
+  {
+    "file": "MaT_0_t3_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 1.1102230246251565e-16
+  },
+  {
+    "file": "MaT_0_t6_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 1.1102230246251565e-16
+  },
+  {
+    "file": "MaT_0_t9_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 1.1102230246251565e-16
+  },
+  {
+    "file": "MaT_300_t3_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 2.220446049250313e-16
+  },
+  {
+    "file": "MaT_300_t6_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 2.220446049250313e-16
+  },
+  {
+    "file": "MaT_300_t9_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 2.220446049250313e-16
+  },
+  {
+    "file": "MaT_900_t3_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 2.7755575615628914e-16
+  },
+  {
+    "file": "MaT_900_t6_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 3.3306690738754696e-16
+  },
+  {
+    "file": "MaT_900_t9_surface.csv",
+    "rows": 1601,
+    "max_arc_difference": 0.0,
+    "max_sigma_difference": 2.7755575615628914e-16
+  }
+]

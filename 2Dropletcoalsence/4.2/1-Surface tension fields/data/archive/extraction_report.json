@@ -1,0 +1,101 @@
+[
+  {
+    "case_id": 0,
+    "t_star": 3,
+    "source": "VTK/SurfaceTension/MaT_0_t3.vtk",
+    "surface_nodes": 676,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 5.141511303253254,
+    "sigma_min": 0.5,
+    "sigma_max": 1.0
+  },
+  {
+    "case_id": 0,
+    "t_star": 6,
+    "source": "VTK/SurfaceTension/MaT_0_t6.vtk",
+    "surface_nodes": 838,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 6.840088337698162,
+    "sigma_min": 0.5000179024837181,
+    "sigma_max": 0.8456377693582461
+  },
+  {
+    "case_id": 0,
+    "t_star": 9,
+    "source": "VTK/SurfaceTension/MaT_0_t9.vtk",
+    "surface_nodes": 715,
+    "surface_paths": 2,
+    "samples": 1601,
+    "arc_over_R": 5.640180780665795,
+    "sigma_min": 0.5061778404282726,
+    "sigma_max": 1.0
+  },
+  {
+    "case_id": 300,
+    "t_star": 3,
+    "source": "VTK/SurfaceTension/MaT_300_t3.vtk",
+    "surface_nodes": 660,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 5.0220495728497685,
+    "sigma_min": 0.494741045757717,
+    "sigma_max": 0.9063313392725802
+  },
+  {
+    "case_id": 300,
+    "t_star": 6,
+    "source": "VTK/SurfaceTension/MaT_300_t6.vtk",
+    "surface_nodes": 750,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 6.2601049128966855,
+    "sigma_min": 0.48076382718551225,
+    "sigma_max": 0.7278186381461887
+  },
+  {
+    "case_id": 300,
+    "t_star": 9,
+    "source": "VTK/SurfaceTension/MaT_300_t9.vtk",
+    "surface_nodes": 558,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 4.101899571952535,
+    "sigma_min": 0.4848973316035377,
+    "sigma_max": 0.8392906899989585
+  },
+  {
+    "case_id": 900,
+    "t_star": 3,
+    "source": "VTK/SurfaceTension/MaT_900_t3.vtk",
+    "surface_nodes": 693,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 5.222239742036005,
+    "sigma_min": 0.34105320268009,
+    "sigma_max": 0.8856813316016667
+  },
+  {
+    "case_id": 900,
+    "t_star": 6,
+    "source": "VTK/SurfaceTension/MaT_900_t6.vtk",
+    "surface_nodes": 824,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 6.530994136280542,
+    "sigma_min": 0.37433181513155317,
+    "sigma_max": 0.7232480033762276
+  },
+  {
+    "case_id": 900,
+    "t_star": 9,
+    "source": "VTK/SurfaceTension/MaT_900_t9.vtk",
+    "surface_nodes": 808,
+    "surface_paths": 1,
+    "samples": 1601,
+    "arc_over_R": 6.277730215679999,
+    "sigma_min": 0.3294591725304038,
+    "sigma_max": 0.7220921873423561
+  }
+]

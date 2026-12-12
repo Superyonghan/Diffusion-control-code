@@ -1,0 +1,17 @@
+{
+  "section": "4.2",
+  "directory": "MaT_0",
+  "sigma_star": 0.5,
+  "MaT": 0,
+  "DeltaT0_K": 0,
+  "gammaT_N_per_m_K": 0.0,
+  "Oh": 0.01,
+  "mu_Pa_s": 0.0035700840326244425,
+  "alpha_m2_s": 1.3333333333333334e-07,
+  "D_m2_s": 1e-09,
+  "qF_J_kg": 500000.0,
+  "T0_K": 298,
+  "TEND_STAR": 15,
+  "MAXLEVEL_INTERFACE": 11,
+  "original_endpoint_case": "SolutalMarangoni"
+}
