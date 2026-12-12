@@ -1,0 +1,17 @@
+case HackB
+geometry axisymmetric f=0.5 meridian revolved 360 degrees
+body neutral light-gray Phong-like shading
+composition hidden
+surface_tension visible silhouette only
+surface_tension_colormap Hack et al. 2021 Fig. 3, 20--70 mN/m
+gamma_water_mN_per_m 72.49486745964316
+0 us <- tecdata-0.vtk
+3.5 us <- tecdata-0.150704.vtk
+7 us <- tecdata-0.301228.vtk
+10 us <- tecdata-0.430385.vtk
+12.5 us <- tecdata-0.537917.vtk
+15 us <- tecdata-0.645625.vtk
+17 us <- tecdata-0.731735.vtk
+20.5 us <- tecdata-0.882321.vtk
+24 us <- tecdata-1.03308.vtk
+27 us <- tecdata-1.16208.vtk

@@ -1,0 +1,18 @@
+case hackb
+experimental_panel e
+composition physical_C=clamp(comp/f,0,1)
+composition_colormap exact Basilisk jet, range 0--1
+surface_tension_colormap Hack et al. 2021 Fig. 3, range 20--70 mN/m
+gamma_water_mN_per_m 72.49486745964316
+full_drop reflection_axis_x -3.5
+interface Contour(f=0.5), axial segment clipped, line_width 28.0, black_halo_width 32.0
+0 us <- tecdata-0.vtk
+3.5 us <- tecdata-0.150704.vtk
+7 us <- tecdata-0.301228.vtk
+10 us <- tecdata-0.430385.vtk
+12.5 us <- tecdata-0.537917.vtk
+15 us <- tecdata-0.645625.vtk
+17 us <- tecdata-0.731735.vtk
+20.5 us <- tecdata-0.882321.vtk
+24 us <- tecdata-1.03308.vtk
+27 us <- tecdata-1.16208.vtk
